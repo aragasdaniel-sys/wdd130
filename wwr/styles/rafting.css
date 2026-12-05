@@ -255,6 +255,7 @@ iframe {
 
 .fieldset-grid legend {
     float: left;
+    grid-row: 1 / 4;
 }
 
 .fieldset-grid div {
