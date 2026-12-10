@@ -292,3 +292,63 @@ iframe {
 }
 
 /*      HOME PAGE        */
+/*      HERO         */
+.home-hero {
+    position: relative;
+}
+
+.home-hero h1 {
+    position: absolute;
+    color: var(--accent1-color);
+    top: 10px;
+    width: 100%;
+    text-align: center;
+    background-color: var(--primary-color);
+    padding: 10px;
+}
+
+.home-hero img {
+    width: 100%;
+    height: auto;
+}
+
+/*      FORM         */
+.home-form {
+    display: grid;
+    padding: 1rem;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1rem;
+
+}
+
+.home-form-container label {
+    display: block;
+    text-align: center;
+}
+
+.home-form-container input {
+    width: 100%;
+    padding: 5px;
+    margin: 5px;
+}
+
+.home-form button {
+    grid-column: 1/-1;
+    width: 200px;
+    padding: 15px;
+    justify-self: center;
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+    border-radius: 5px;
+    font-size: 1.2rem;
+
+}
+
+.home-form button:hover,
+.home-form button:focus {
+    background-color: var(--accent1-color);
+    cursor: pointer;
+}
+
+/*      CALL TO ACTION       */
