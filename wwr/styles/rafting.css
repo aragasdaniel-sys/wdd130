@@ -292,11 +292,3 @@ iframe {
 }
 
 /*      HOME PAGE        */
-.home-page-hero img {
-    position: relative;
-}
-
-.home-page-hero h1 {
-    position: absolute;
-    top: 150px;
-}
