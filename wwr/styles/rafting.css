@@ -352,3 +352,27 @@ iframe {
 }
 
 /*      CALL TO ACTION       */
+.home-call-to-action {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}
+
+.home-call-to-action h2,
+.home-call-to-action a {
+    grid-column: 1/-1;
+    text-align: center;
+    padding: 0.3rem;
+    margin: 0.3rem;
+}
+
+.home-call-to-action figure img,
+.home-call-to-action figure figcaption {
+    width: 100%;
+    height: auto;
+    padding: 1rem;
+}
+
+.home-call-to-action a:hover {
+    cursor: pointer;
+}
