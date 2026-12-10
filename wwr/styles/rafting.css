@@ -295,6 +295,7 @@ iframe {
 /*      HERO         */
 .home-hero {
     position: relative;
+    margin-bottom: 1.5rem;
 }
 
 .home-hero h1 {
@@ -315,22 +316,21 @@ iframe {
 /*      FORM         */
 .home-form {
     display: grid;
-    padding: 1rem;
+    padding: 1.5rem;
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
-    margin: 1rem;
 
 }
 
 .home-form-container label {
     display: block;
     text-align: center;
+    padding: 0.5rem;
 }
 
 .home-form-container input {
     width: 100%;
-    padding: 5px;
-    margin: 5px;
+    padding: 0.3rem;
 }
 
 .home-form button {
