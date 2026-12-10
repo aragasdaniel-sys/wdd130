@@ -438,3 +438,12 @@ iframe {
 }
 
 /*      TABLES       */
+.river-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.river-table th,
+.river-table td {
+    padding: 10px;
+}
